@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-05T18:33:09",
- "google": "ok",
- "cloudflare": "erro: HTTP 400: {\"success\":false,\"errors\":[{\"code\":9106,\"message\":\"Authentication failed (status: 400)\"}],\"messages\":[],\"result\":null}\n",
+ "quando": "2026-12-05T19:43:10",
+ "google": "erro: HTTP 401: API key not valid. Please pass a valid API key.",
+ "cloudflare": "ok",
  "instagram": "faltando"
 }
