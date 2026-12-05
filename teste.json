@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-05T18:25:48",
+ "quando": "2026-12-05T18:33:09",
  "google": "ok",
  "cloudflare": "erro: HTTP 400: {\"success\":false,\"errors\":[{\"code\":9106,\"message\":\"Authentication failed (status: 400)\"}],\"messages\":[],\"result\":null}\n",
  "instagram": "faltando"
